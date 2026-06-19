@@ -1,0 +1,5 @@
+﻿boto3
+pandas
+plotly
+python-dotenv
+streamlit
